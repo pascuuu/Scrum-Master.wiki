@@ -37,13 +37,6 @@ Estos valores no solo hacen que Scrum funcione, sino que crean un *ambiente de t
 - *Adaptación*: Ajustar la forma de trabajo según lo aprendido.
 - *Colaboración*: Trabajo conjunto para lograr objetivos comunes.
 
----
-
-## 📊 Diagrama conceptual
-
-Crea una nube de palabras o un gráfico de pilares con los cinco valores y principios que los rodean.
-
-![Diagrama Valores Scrum](../assets/diagrama_valores.png)
 
 ---
 
