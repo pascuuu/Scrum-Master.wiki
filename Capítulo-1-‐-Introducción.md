@@ -30,9 +30,7 @@ Se destaca que *Scrum* no nació como un conjunto de reglas fijas, sino como una
 
 ## 📊 Diagrama conceptual
 
-![Diagrama Introducción](../assets/diagrama_introduccion.png)
-
-> 📌 Si aún no lo has subido, añade tu diagrama al repositorio en la carpeta /assets.
+![diagrama introduccion](https://github.com/user-attachments/assets/968d0b94-1f32-4176-9066-5a29b8194b6f)
 
 ---
 
