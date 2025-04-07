@@ -27,13 +27,6 @@ Todos los miembros comparten la responsabilidad del éxito del proyecto.
 - *Backlog*: Lista priorizada de requisitos.
 - *Valor del producto*: Beneficio que aporta el producto al negocio o usuario final.
 
----
-
-## 📊 Diagrama conceptual
-
-📌 Puedes usar un esquema con tres columnas (uno por cada rol) o un diagrama tipo Venn si quieres mostrar colaboración.
-
-![Diagrama Roles Scrum](../assets/diagrama_roles.png)
 
 ---
 
