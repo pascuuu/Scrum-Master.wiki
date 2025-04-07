@@ -8,12 +8,12 @@ Este espacio documenta la lectura y análisis del libro *"Scrum Master" (Scrum M
 
 ## 👥 Equipo de trabajo
 
-Grupo: *Nombre del grupo / clase*
+Grupo: *SDD*
 
 *Integrantes:*
-- David Pérez (@david-perez)
-- [Nombre Apellido] (@usuarioGitHub)
-- [Nombre Apellido] (@usuarioGitHub)
+- David Temiño (@dtm1002)
+- Diego Ugarte (@dul1003)
+- Sergio Pascual (@spr1016)
 
 ---
 
