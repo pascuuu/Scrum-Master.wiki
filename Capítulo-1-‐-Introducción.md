@@ -37,10 +37,24 @@ Se destaca que *Scrum* no nació como un conjunto de reglas fijas, sino como una
 ## ❓ Preguntas de comprensión
 
 1. ¿Por qué se considera Scrum una respuesta a la gestión predictiva?
+Scrum responde a la rigidez de los modelos tradicionales adaptándose al cambio constante.
+Promueve ciclos cortos, retroalimentación continua y entrega incremental.
+
 2. ¿Cuál es la principal diferencia entre un equipo ágil y uno tradicional?
+El equipo ágil es autoorganizado, multifuncional y colaborativo.
+En cambio, el equipo tradicional es jerárquico y con roles fijos.
+
 3. ¿Qué significa desarrollo incremental y cómo se aplica en Scrum?
+Es construir el producto en partes funcionales que suman valor.
+En Scrum, cada Sprint entrega un incremento usable y potencialmente entregable.
+
 4. ¿Por qué es importante el empirismo en los marcos ágiles?
+Porque permite aprender de la experiencia y adaptarse con base en hechos.
+Scrum se basa en transparencia, inspección y adaptación constantes.
+
 5. ¿Qué papel tienen las personas frente a los procesos en el manifiesto ágil?
+Se prioriza la colaboración y el talento humano sobre reglas rígidas.
+Las personas son clave para la creatividad, innovación y éxito del equipo.
 
 ---
 
