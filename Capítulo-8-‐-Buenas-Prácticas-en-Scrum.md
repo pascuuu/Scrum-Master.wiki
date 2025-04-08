@@ -41,10 +41,20 @@ Estas prácticas ayudan a *mejorar la comunicación*, reducir errores y fomentar
 ## ❓ Preguntas de comprensión
 
 1. ¿Qué diferencia hay entre DoR y DoD?
+La DoR (Definition of Ready) indica cuándo una tarea está lista para comenzar; la DoD (Definition of Done) define cuándo está completamente terminada.
+
 2. ¿Cómo ayuda un Burn-down chart en el seguimiento del sprint?
+Muestra visualmente cuánto trabajo queda por hacer, ayudando a monitorear el progreso y detectar desvíos a tiempo.
+
+
 3. ¿Qué valor aporta la revisión entre compañeros?
+Mejora la calidad del trabajo, fomenta el aprendizaje mutuo y previene errores antes de que lleguen al producto final.
+
 4. ¿Por qué usar integración continua en proyectos Scrum?
+Detecta errores rápidamente, asegura que el código funcione bien en conjunto y acelera la entrega de valor.
+
 5. ¿Qué beneficios tiene refinar el backlog regularmente?
+Asegura que los ítems estén claros, priorizados y listos para el trabajo, mejorando la planificación y el enfoque del equipo.
 
 ---
 
