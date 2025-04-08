@@ -50,10 +50,23 @@ El ciclo promueve la entrega de valor continua, el trabajo colaborativo y la mej
 ## ❓ Preguntas de comprensión
 
 1. ¿Qué es un sprint y cuál es su función?
+Su función es entregar un incremento del producto listo y funcional.
+
 2. ¿Qué roles existen en un equipo Scrum y qué hace cada uno?
+Product Owner gestiona el backlog y prioriza valor;
+Scrum Master guía al equipo y elimina impedimentos; Developers construyen el producto.
+
 3. ¿Qué eventos ocurren dentro de un sprint?
+Sprint Planning, Daily Scrum, Sprint Review y Sprint Retrospective.
+Cada evento tiene un propósito para inspección, adaptación y mejora.
+
 4. ¿Qué diferencia hay entre Product Backlog y Sprint Backlog?
+El Product Backlog es la lista completa de funcionalidades del producto.
+El Sprint Backlog contiene los ítems seleccionados para el Sprint actual.
+
 5. ¿Qué es un incremento y cuándo se considera “hecho”?
+Es la suma de todo lo completado en un Sprint, que aporta valor al producto.
+Se considera “hecho” cuando cumple con la Definition of Done del equipo.
 
 ---
 
