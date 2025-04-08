@@ -33,11 +33,19 @@ La estimación ágil promueve la *transparencia y la participación de todo el e
 ## ❓ Preguntas de comprensión
 
 1. ¿Qué son los puntos de historia y cómo se usan?
-2. ¿Cómo funciona el Planning Poker?
-3. ¿Qué ventajas tiene estimar de forma relativa en lugar de exacta?
-4. ¿Qué es la velocidad del equipo y cómo se calcula?
-5. ¿Por qué es importante la participación de todo el equipo en la estimación?
+Son unidades relativas para estimar el esfuerzo de una tarea; ayudan a planificar y medir el trabajo del equipo.
 
+2. ¿Cómo funciona el Planning Poker?
+Es una técnica en la que cada miembro del equipo estima en secreto con cartas, y luego se discuten las diferencias para llegar a un consenso
+
+3. ¿Qué ventajas tiene estimar de forma relativa en lugar de exacta?
+Permite comparar tareas entre sí, evita falsas expectativas y es más fácil de consensuar entre el equipo.
+
+4. ¿Qué es la velocidad del equipo y cómo se calcula?
+Es la cantidad promedio de puntos de historia completados por Sprint; se calcula sumando los puntos entregados en varios Sprints.
+
+5. ¿Por qué es importante la participación de todo el equipo en la estimación?
+Porque mejora la precisión, promueve el compromiso y aprovecha el conocimiento colectivo del equipo.
 ---
 
 ## 🔗 Enlaces de interés
