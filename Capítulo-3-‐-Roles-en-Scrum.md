@@ -33,11 +33,19 @@ Todos los miembros comparten la responsabilidad del éxito del proyecto.
 ## ❓ Preguntas de comprensión
 
 1. ¿Qué función cumple el Scrum Master en el equipo?
-2. ¿Por qué es importante la figura del Product Owner?
-3. ¿Qué se espera de los desarrolladores en un equipo Scrum?
-4. ¿Cómo se garantiza la autogestión en un equipo?
-5. ¿Cuál es la relación entre los roles y la entrega de valor?
+Facilita el uso correcto de Scrum, elimina obstáculos y promueve la mejora continua.
 
+2. ¿Por qué es importante la figura del Product Owner?
+Porque gestiona el Product Backlog y asegura que el equipo trabaje en lo que más valor aporta al cliente.
+
+3. ¿Qué se espera de los desarrolladores en un equipo Scrum?
+Que entreguen incrementos funcionales, colaboren y se autogestionen para alcanzar los objetivos del sprint.
+
+4. ¿Cómo se garantiza la autogestión en un equipo?
+Dando al equipo autonomía, responsabilidad compartida y claridad sobre los objetivos.
+
+5. ¿Cuál es la relación entre los roles y la entrega de valor?
+Cada rol tiene funciones específicas que, al trabajar en conjunto, permiten entregar valor de forma continua y efectiva.
 ---
 
 ## 🔗 Enlaces de interés
