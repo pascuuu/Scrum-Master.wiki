@@ -34,11 +34,19 @@ Todos los eventos están *timeboxed* (duración máxima fijada) para evitar reun
 ## ❓ Preguntas de comprensión
 
 1. ¿Qué propósito tiene cada evento en Scrum?
-2. ¿Qué diferencia hay entre la Sprint Review y la Retrospectiva?
-3. ¿Por qué se usan reuniones timeboxed?
-4. ¿Qué beneficios aporta el Daily Scrum?
-5. ¿Cómo ayuda la retrospectiva a la mejora continua?
+Facilitar la planificación, seguimiento, revisión y mejora del trabajo en cada sprint.
 
+2. ¿Qué diferencia hay entre la Sprint Review y la Retrospectiva?
+La Review evalúa el producto entregado; la Retrospectiva evalúa cómo trabaja el equipo.
+
+3. ¿Por qué se usan reuniones timeboxed?
+Para mantener la concentración, evitar distracciones y respetar el tiempo del equipo.
+
+4. ¿Qué beneficios aporta el Daily Scrum?
+Mejora la coordinación, detecta bloqueos y alinea al equipo cada día.
+
+5. ¿Cómo ayuda la retrospectiva a la mejora continua?
+Permite identificar problemas y aplicar cambios que mejoran el proceso de trabajo.
 ---
 
 ## 🔗 Enlaces de interés
