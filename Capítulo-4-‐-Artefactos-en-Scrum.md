@@ -33,10 +33,19 @@ Todos los artefactos deben estar acompañados de *mecanismos de inspección y ad
 ## ❓ Preguntas de comprensión
 
 1. ¿Qué es el Product Backlog y quién lo gestiona?
+Es una lista ordenada de todo lo que se necesita en el producto, gestionada por el Product Owner.
+
 2. ¿Cuál es la diferencia entre el Product Backlog y el Sprint Backlog?
+El Product Backlog contiene todo lo que se desea del producto; el Sprint Backlog solo lo que se hará en el Sprint actual.
+
 3. ¿Qué es un incremento y qué lo hace “entregable”?
+Es el resultado funcional de un Sprint; es entregable cuando cumple con la Definition of Done.
+
 4. ¿Qué papel juega la Definition of Done?
+Define los criterios mínimos de calidad que debe cumplir un incremento para considerarse completo.
+
 5. ¿Por qué es importante la transparencia en los artefactos?
+Permite que todos los involucrados tengan una comprensión clara y compartida del trabajo y su estado.
 
 ---
 
