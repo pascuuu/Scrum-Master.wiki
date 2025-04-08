@@ -43,11 +43,19 @@ Estos valores no solo hacen que Scrum funcione, sino que crean un *ambiente de t
 ## ❓ Preguntas de comprensión
 
 1. ¿Qué valores promueve Scrum y por qué son importantes?
-2. ¿Cómo afectan los valores a la forma de trabajar de un equipo ágil?
-3. ¿Qué es la inspección y cómo se aplica en Scrum?
-4. ¿Por qué es fundamental la transparencia en Scrum?
-5. ¿Cómo contribuye la mejora continua al éxito del equipo?
+Compromiso, coraje, foco, respeto y apertura; son clave para fomentar confianza, colaboración y entrega de valor.
 
+2. ¿Cómo afectan los valores a la forma de trabajar de un equipo ágil?
+Guían el comportamiento del equipo, mejoran la comunicación y refuerzan el trabajo en equipo.
+
+3. ¿Qué es la inspección y cómo se aplica en Scrum?
+Es revisar regularmente el progreso y el proceso para detectar desviaciones y corregirlas a tiempo.
+
+4. ¿Por qué es fundamental la transparencia en Scrum?
+Porque permite que todos comprendan el estado real del proyecto y tomen decisiones informadas.
+
+5. ¿Cómo contribuye la mejora continua al éxito del equipo?
+Permite evolucionar el proceso de trabajo, resolver problemas y aumentar la eficiencia en cada sprint.
 ---
 
 ## 🔗 Enlaces de interés
